@@ -1,15 +1,22 @@
 package entities;
 public class Rettangolo {
 
-    public double height;
-            public double width;
+    private double height;
+            private double width;
                     public Rettangolo(double height, double width){
         this.height= height;
                 this.width= width;
                     }
 
+    public double getHeight() {
+        return height;
+    }
 
-                    public double getPerimeter(){
+    public double getWidth() {
+        return width;
+    }
+
+    public double getPerimeter(){
                         return (height+height+width+width);
                     }
                     public double getArea(){
